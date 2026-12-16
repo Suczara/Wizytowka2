@@ -1,2 +1,0 @@
-# Wizytowka2
-Wizytówka
